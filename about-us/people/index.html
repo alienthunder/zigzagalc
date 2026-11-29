@@ -169,11 +169,8 @@ li.bbp-topic-title,a.bbp-forum-title {
 }		</style>
 		
 <style id="zz-facilitators-grid">
-.elementor-element-95980a7 .swiper-wrapper{align-items:stretch!important}
-.elementor-element-95980a7 .swiper-slide{display:flex!important}
-.elementor-element-95980a7 .swiper-slide>.e-con{flex:1 1 auto!important;display:flex!important}
-.elementor-element-95980a7 .swiper-slide>.e-con>.e-con-inner{flex:1 1 auto!important;display:flex!important;align-items:stretch!important}
-.elementor-element-95980a7 .swiper-slide>.e-con>.e-con-inner>.e-con{flex:1 1 auto!important;display:flex!important;flex-direction:column!important}
+.elementor-element-95980a7 .swiper-wrapper{align-items:flex-start!important}
+.elementor-element-95980a7 .swiper-slide>.e-con>.e-con-inner>.e-con{display:flex!important;flex-direction:column!important}
 .elementor-element-95980a7 .elementor-widget-tp-unfold{flex:1 1 auto!important;display:flex!important;flex-direction:column!important}
 .elementor-element-95980a7 .elementor-widget-tp-unfold>.tp-unfold-wrapper{flex:1 1 auto!important;display:flex!important;flex-direction:column!important}
 .elementor-element-95980a7 .tp-unfold-last-toggle{margin-top:auto!important}
@@ -1210,5 +1207,25 @@ const a=JSON.parse(document.getElementById("wp-emoji-settings").textContent),o=(
 	<div id="zz-promo" role="dialog" aria-modal="true" aria-label="ZigZag open house" hidden><div class="zz-promo-box"><button type="button" class="zz-promo-x" aria-label="Close">&times;</button><a href="/contact/"><img src="/wp-content/uploads/2026/11/open-house-flyer.jpg" width="1632" height="2112" decoding="async" fetchpriority="low" alt="Come play with us. ZigZag open house, Sunday December 6, 2:00 to 4:30 pm, 24 Thompson Rd, Asheville. Few spots available for Spring 2027. Schedule a tour at zigzagalc.org"></a></div></div>
 <style id="zz-promo-css">#zz-promo{position:fixed;inset:0;z-index:99999;background:rgba(20,20,26,.72);display:flex;align-items:center;justify-content:center;padding:28px;box-sizing:border-box;opacity:0;transition:opacity .25s}#zz-promo[hidden]{display:none}#zz-promo.on{opacity:1}.zz-promo-box{position:relative;display:block;line-height:0;margin:auto}.zz-promo-box a{display:block;line-height:0}.zz-promo-box img{display:block;height:auto;width:auto;max-width:min(560px,calc(100vw - 56px));max-height:calc(100vh - 56px);max-height:calc(100dvh - 56px);border-radius:10px;box-shadow:0 12px 40px rgba(0,0,0,.45)}.zz-promo-x{position:absolute;top:-19px;right:-19px;width:38px;height:38px;border-radius:50%!important;border:0!important;background:#fff!important;color:#15151a!important;font:700 26px/38px sans-serif;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.35);padding:0!important;margin:0;z-index:2}</style>
 <script id="zz-promo-js">(function(){var END=new Date('2026-12-06T16:30:00-05:00');if(new Date()>END)return;var k='zzPromoSeen',seen=false;try{seen=sessionStorage.getItem(k)}catch(e){}if(seen)return;var d=document.getElementById('zz-promo');if(!d)return;function close(){d.classList.remove('on');setTimeout(function(){d.hidden=true},250);document.removeEventListener('keydown',esc);try{sessionStorage.setItem(k,'1')}catch(e){}}function esc(e){if(e.key==='Escape')close()}d.addEventListener('click',function(e){if(e.target===d||e.target.closest('.zz-promo-x'))close()});d.hidden=false;requestAnimationFrame(function(){d.classList.add('on')});document.addEventListener('keydown',esc);var x=d.querySelector('.zz-promo-x');if(x)x.focus();})();</script>
+<script id="zz-facilitators-even">
+(function(){
+function cards(){return Array.prototype.slice.call(document.querySelectorAll('.elementor-element-95980a7 .swiper-slide>.e-con>.e-con-inner>.e-con'));}
+function even(){
+var cs=cards();if(!cs.length)return;
+cs.forEach(function(c){c.style.minHeight='';});
+var rows={};
+cs.forEach(function(c){var t=Math.round(c.getBoundingClientRect().top+window.scrollY);(rows[t]=rows[t]||[]).push(c);});
+Object.keys(rows).forEach(function(k){var r=rows[k];if(r.length<2)return;
+var open=r.some(function(c){var b=c.querySelector('.tp-unfold-toggle');return b&&/less/i.test(b.textContent);});
+if(open)return;
+var m=0;r.forEach(function(c){m=Math.max(m,c.offsetHeight);});
+r.forEach(function(c){c.style.minHeight=m+'px';});});
+}
+var t;function later(){clearTimeout(t);t=setTimeout(even,150);}
+if(document.readyState==='complete')even();else window.addEventListener('load',even);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(even);
+window.addEventListener('resize',later);
+})();
+</script>
 </body>
 </html>
