@@ -208,6 +208,12 @@ li.bbp-topic-title,a.bbp-forum-title {
 .zzs-sec{padding:56px 20px 72px}
 .zzs-sec.zzs-band{background:#FBF6EE;position:relative}
 .zzs-band:before{content:"";position:absolute;left:0;right:0;top:-1px;height:18px;background:linear-gradient(135deg,#fff 33.33%,transparent 33.33%) 0 0/36px 36px,linear-gradient(225deg,#fff 33.33%,transparent 33.33%) 0 0/36px 36px}
+.zzs-sec.zzs-stage{margin-top:44px;padding-top:70px;padding-bottom:84px;background:radial-gradient(ellipse 45% 60% at 18% 0%,rgba(255,212,90,.22),transparent 70%),radial-gradient(ellipse 45% 60% at 82% 0%,rgba(242,140,40,.18),transparent 70%),linear-gradient(180deg,#5a2a6b,#3f1a4b)}
+.zzs-stage .zzs-sub h2{color:#fff}
+.zzs-stage .zzs-sub h2:after{content:"";display:block;width:64px;height:4px;margin:12px auto 0;border-radius:2px;background:linear-gradient(90deg,#FFD45A,#F28C28,#E2403A)}
+.zzs-stage .zzs-play{box-shadow:0 10px 30px rgba(0,0,0,.28)}
+.zzs-stage .zzs-play:hover{box-shadow:0 18px 40px rgba(0,0,0,.36)}
+.zzs-stage+.zzs-band:before{background:linear-gradient(135deg,#3f1a4b 33.33%,transparent 33.33%) 0 0/36px 36px,linear-gradient(225deg,#3f1a4b 33.33%,transparent 33.33%) 0 0/36px 36px}
 .zzs-sub{text-align:center;margin:0 auto 36px;max-width:680px;scroll-margin-top:110px}
 .zzs-sub h2{margin:0 0 8px;font:700 clamp(26px,3vw,36px)/1.2 "Montserrat",sans-serif;color:#512260}
 .zzs-sub p{margin:0;font-size:16px;line-height:1.65;color:#666}
@@ -248,7 +254,7 @@ li.bbp-topic-title,a.bbp-forum-title {
 .zzs-lb button:hover{background:rgba(255,255,255,.3)}
 .zzs-lb .x{top:14px;right:14px}.zzs-lb .pv{left:10px;top:50%;margin-top:-24px}.zzs-lb .nx{right:10px;top:50%;margin-top:-24px}
 @media(max-width:1024px){.zzs-months{grid-template-columns:repeat(2,1fr)}.zzs-play:first-child{flex-direction:column}.zzs-play:first-child .zz-vid{flex:none}.zzs-play:first-child .zzs-play-txt{padding:20px 24px 24px}.zzs-play:first-child h3{font-size:24px}}
-@media(max-width:767px){.zzs-intro{padding:36px 16px 0}.zzs-sec{padding:40px 16px 52px}.zzs-plays,.zzs-months{grid-template-columns:1fr;gap:22px}.zzs-lead{font-size:16px}.zzs-lb{padding:56px 10px}.zzs-lb .pv,.zzs-lb .nx{top:auto;bottom:14px;margin:0}.zzs-lb .pv{left:calc(50% - 60px)}.zzs-lb .nx{right:calc(50% - 60px)}.zzs-lb img{max-height:calc(100vh - 190px)}}
+@media(max-width:767px){.zzs-intro{padding:36px 16px 0}.zzs-sec{padding:40px 16px 52px}.zzs-sec.zzs-stage{margin-top:32px;padding-top:52px;padding-bottom:60px}.zzs-plays,.zzs-months{grid-template-columns:1fr;gap:22px}.zzs-lead{font-size:16px}.zzs-lb{padding:56px 10px}.zzs-lb .pv,.zzs-lb .nx{top:auto;bottom:14px;margin:0}.zzs-lb .pv{left:calc(50% - 60px)}.zzs-lb .nx{right:calc(50% - 60px)}.zzs-lb img{max-height:calc(100vh - 190px)}}
 </style>
 </head>
 
@@ -336,7 +342,7 @@ class="hfeed site" id="page">
 <p class="zzs-lead">At ZigZag, kids and teens follow what lights them up, and sometimes that turns into a full production on a real stage or a piece of art that stops you in your tracks. Here are recordings of our recent plays, and the artwork our kids made for the 2027 ZigZag digital calendar.</p>
 <div class="zzs-jump"><a href="#zzs-plays">Watch the plays</a><a href="#zzs-art">See the art</a></div>
 </div></div>
-<div class="zzs-sec"><div class="zzs-wrap">
+<div class="zzs-sec zzs-band zzs-stage"><div class="zzs-wrap">
 <div class="zzs-sub" id="zzs-plays"><h2>On stage</h2></div>
 <div class="zzs-plays">
 <article class="zzs-play">
