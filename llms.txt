@@ -24,7 +24,7 @@
 - [Home](https://zigzagalc.org/): what ZigZag is
 - [How It Works](https://zigzagalc.org/how-it-works/): a typical day, pods, classes and field trips
 - [Who We Are](https://zigzagalc.org/about-us/who-we-are/): our community, beliefs, practices and values
-- [Showcase](https://zigzagalc.org/about-us/showcase/): recordings of ZigZag kids' plays and original musicals, and the kid-made art in the 2027 ZigZag calendar
+- [Showcase](https://zigzagalc.org/about-us/showcase/): recordings of ZigZag kids' plays and the kid-made art in the 2027 ZigZag calendar
 - [Our Campus](https://zigzagalc.org/about-us/campus/): the mini-campus near Bent Creek
 - [Our People](https://zigzagalc.org/about-us/people/): facilitators, mentors and council
 - [Classes](https://zigzagalc.org/classes/): this semester's class schedule
